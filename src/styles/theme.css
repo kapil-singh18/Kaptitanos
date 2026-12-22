@@ -1,0 +1,448 @@
+/* ==========================================================================
+   Kaptitanos Design Tokens — Dark (default) & Light themes
+   No hardcoded hex colors in components; reference these variables everywhere.
+   ========================================================================== */
+
+:root,
+:root[data-theme="dark"] {
+  --bg: #0A1214;
+  --bg-elevated: #111C1F;
+  --surface: #162326;
+  --text: #EAF4F3;
+  --text-muted: #8FA9A8;
+  --border: rgba(234, 244, 243, 0.10);
+  --border-strong: rgba(234, 244, 243, 0.18);
+  --teal: #2DD4BF;
+  --orange: #FF8A3D;
+
+  /* Derived surface & contrast tokens */
+  --on-teal: #061414;
+  --on-orange: #1A0D04;
+  --teal-soft: rgba(45, 212, 191, 0.12);
+  --teal-glow: rgba(45, 212, 191, 0.24);
+  --orange-soft: rgba(255, 138, 61, 0.14);
+  --orange-glow: rgba(255, 138, 61, 0.26);
+  --header-bg: rgba(10, 18, 20, 0.78);
+  --card-shadow: 0 24px 60px -28px rgba(0, 0, 0, 0.65);
+  --card-shadow-hover: 0 28px 70px -26px rgba(45, 212, 191, 0.20), 0 0 0 1px rgba(45, 212, 191, 0.28);
+  --device-frame: #060B0C;
+  --device-bezel: #1C2D31;
+  --device-stand: #162427;
+  --hero-scrim: radial-gradient(ellipse 68% 58% at 50% 42%, rgba(10, 18, 20, 0.72) 0%, rgba(10, 18, 20, 0.34) 55%, rgba(10, 18, 20, 0) 100%);
+  --contact-scrim: linear-gradient(180deg, rgba(10, 18, 20, 0.88) 0%, rgba(10, 18, 20, 0.62) 48%, rgba(10, 18, 20, 0.82) 100%);
+
+  /* Pixel Valley Palette — Night */
+  --px-night-sky-top: #04090E;
+  --px-night-sky-mid: #0C1A24;
+  --px-night-sky-low: #1D2530;
+  --px-night-horizon: #FF8A3D;
+  --px-night-horizon-soft: rgba(255, 138, 61, 0.32);
+  --px-night-mtn-far: #13222B;
+  --px-night-mtn-mid: #0F1C22;
+  --px-night-mtn-near: #0B1519;
+  --px-night-snow: #647F8A;
+  --px-night-snow-lit: #9BB8C0;
+  --px-night-water: #1D7E80;
+  --px-night-water-foam: #8DE8DF;
+  --px-night-meadow-far: #0D201D;
+  --px-night-meadow-near: #091815;
+  --px-night-tree-dark: #071211;
+  --px-night-tree-mid: #0F2925;
+  --px-night-cloud: #1E2E36;
+  --px-moon: #F3F0DE;
+  --px-star: #EAF4F3;
+  --px-firefly: #FFD27D;
+
+  /* Pixel Valley Palette — Day (kept accessible for smooth crossfade) */
+  --px-day-sky-top: #62B9CE;
+  --px-day-sky-mid: #A2DCE2;
+  --px-day-sky-low: #E8F3E4;
+  --px-day-sun: #FFE082;
+  --px-day-sun-halo: rgba(255, 224, 130, 0.40);
+  --px-day-cloud: #F9FBF7;
+  --px-day-cloud-shade: #D8E8EC;
+  --px-day-mtn-far: #6D9EA8;
+  --px-day-mtn-mid: #4D8088;
+  --px-day-mtn-near: #356066;
+  --px-day-snow: #F6F8F5;
+  --px-day-snow-shade: #C7DEE2;
+  --px-day-water: #22A6B3;
+  --px-day-water-foam: #ECFBFA;
+  --px-day-meadow-far: #5FA66E;
+  --px-day-meadow-near: #3C7D53;
+  --px-day-tree-dark: #1E4D36;
+  --px-day-tree-mid: #2C6B49;
+
+  /* Pixel Contact Sunset / Night */
+  --px-sunset-top: #262238;
+  --px-sunset-mid: #8B433B;
+  --px-sunset-low: #E8823A;
+  --px-sunset-sun: #FFD480;
+  --px-sunset-ridge-far: #4E2F3A;
+  --px-sunset-ridge-mid: #2E1F2A;
+  --px-sunset-ridge-near: #1A141B;
+
+  /* Pixel Portrait Palette */
+  --px-skin: #E7B38C;
+  --px-skin-shade: #CE9068;
+  --px-hair: #161F22;
+  --px-hair-hi: #2D3D42;
+  --px-shirt: #0D9488;
+  --px-shirt-shade: #096960;
+  --px-glasses: #0A1214;
+  --px-collar: #FF8A3D;
+
+  /* Mockup Showcase Gradients */
+  --mock-1-a: #0F2E30;
+  --mock-1-b: #164A47;
+  --mock-2-a: #2E1D13;
+  --mock-2-b: #52301C;
+  --mock-3-a: #12242C;
+  --mock-3-b: #1D3E4A;
+  --mock-4-a: #241F1A;
+  --mock-4-b: #3E3328;
+  --mock-5-a: #102A26;
+  --mock-5-b: #1A463F;
+  --mock-6-a: #271E2E;
+  --mock-6-b: #432E47;
+
+  /* Error & Success states */
+  --success: #2DD4BF;
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+
+  /* Typography */
+  --font-pixel: "Pixelify Sans", "Space Grotesk", ui-monospace, monospace;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root[data-theme="light"] {
+  --bg: #F6F3EC;
+  --bg-elevated: #FFFFFF;
+  --surface: #ECE8DE;
+  --text: #0E1B1D;
+  --text-muted: #51676A;
+  --border: rgba(14, 27, 29, 0.12);
+  --border-strong: rgba(14, 27, 29, 0.22);
+  --teal: #0D9488;
+  --orange: #EA6A12;
+
+  /* Derived surface & contrast tokens */
+  --on-teal: #FFFFFF;
+  --on-orange: #FFFFFF;
+  --teal-soft: rgba(13, 148, 136, 0.10);
+  --teal-glow: rgba(13, 148, 136, 0.22);
+  --orange-soft: rgba(234, 106, 18, 0.12);
+  --orange-glow: rgba(234, 106, 18, 0.24);
+  --header-bg: rgba(246, 243, 236, 0.80);
+  --card-shadow: 0 22px 50px -28px rgba(14, 27, 29, 0.20);
+  --card-shadow-hover: 0 26px 60px -26px rgba(13, 148, 136, 0.24), 0 0 0 1px rgba(13, 148, 136, 0.30);
+  --device-frame: #182628;
+  --device-bezel: #27393D;
+  --device-stand: #C6C1B5;
+  --hero-scrim: radial-gradient(ellipse 68% 58% at 50% 42%, rgba(246, 243, 236, 0.82) 0%, rgba(246, 243, 236, 0.42) 55%, rgba(246, 243, 236, 0) 100%);
+  --contact-scrim: linear-gradient(180deg, rgba(246, 243, 236, 0.90) 0%, rgba(246, 243, 236, 0.62) 48%, rgba(246, 243, 236, 0.82) 100%);
+
+  /* Pixel Portrait Adjustments */
+  --px-glasses: #0E1B1D;
+  --px-collar: #EA6A12;
+
+  /* Mockup Showcase Gradients (still rich & vibrant inside laptop/phone screens) */
+  --mock-1-a: #D7EFEA;
+  --mock-1-b: #A9DDD3;
+  --mock-2-a: #FBE6D4;
+  --mock-2-b: #F2C8A4;
+  --mock-3-a: #DAE9F0;
+  --mock-3-b: #B2D1DE;
+  --mock-4-a: #EFE8D9;
+  --mock-4-b: #DCD0B6;
+  --mock-5-a: #D8ECE3;
+  --mock-5-b: #B2D8C7;
+  --mock-6-a: #E8E0F0;
+  --mock-6-b: #CEBEE0;
+
+  /* Error & Success states */
+  --success: #0D9488;
+  --danger: #DC2626;
+  --danger-soft: rgba(220, 38, 38, 0.10);
+}
+
+/* Base document styles */
+html {
+  scroll-behavior: auto;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Smooth 250ms transition strictly on background-color, color, and border-color */
+body,
+header,
+footer,
+main,
+section,
+article,
+aside,
+nav,
+div,
+a,
+button,
+input,
+textarea,
+span,
+h1,
+h2,
+h3,
+h4,
+p,
+li {
+  transition-property: background-color, color, border-color;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Disable theme color transition on elements that use transform/opacity motion directly */
+.no-theme-transition {
+  transition-property: none;
+}
+
+/* Typography helpers */
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Accessible visible focus rings */
+:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+}
+
+/* Selection styling */
+::selection {
+  background-color: var(--teal);
+  color: var(--on-teal);
+}
+
+/* Subtle dot/pixel grid utility for visual depth */
+.pixel-canvas-rendering {
+  image-rendering: pixelated;
+  shape-rendering: crispEdges;
+}
+
+/* Scene crossfade (~600ms) for Light/Dark pixel landscapes */
+.scene-layer {
+  transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Marquee animation (pauses on hover) */
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.marquee-wrapper:hover .marquee-track,
+.marquee-wrapper:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Pixel-art ambient keyframe animations (transform & opacity only) */
+@keyframes cloud-drift-slow {
+  0% {
+    transform: translate3d(-24px, 0, 0);
+  }
+  50% {
+    transform: translate3d(28px, 0, 0);
+  }
+  100% {
+    transform: translate3d(-24px, 0, 0);
+  }
+}
+
+@keyframes cloud-drift-reverse {
+  0% {
+    transform: translate3d(22px, 0, 0);
+  }
+  50% {
+    transform: translate3d(-30px, 0, 0);
+  }
+  100% {
+    transform: translate3d(22px, 0, 0);
+  }
+}
+
+@keyframes star-twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes firefly-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+  30% {
+    transform: translate3d(10px, -14px, 0);
+    opacity: 0.95;
+  }
+  65% {
+    transform: translate3d(-8px, -24px, 0);
+    opacity: 0.7;
+  }
+}
+
+@keyframes waterfall-flow {
+  0% {
+    transform: translate3d(0, -14px, 0);
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate3d(0, 18px, 0);
+    opacity: 0.2;
+  }
+}
+
+@keyframes speech-bob {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0);
+  }
+}
+
+.anim-cloud-1 {
+  animation: cloud-drift-slow 24s ease-in-out infinite;
+}
+
+.anim-cloud-2 {
+  animation: cloud-drift-reverse 32s ease-in-out infinite;
+}
+
+.anim-twinkle {
+  animation: star-twinkle 3.6s ease-in-out infinite;
+}
+
+.anim-firefly {
+  animation: firefly-float 6.4s ease-in-out infinite;
+}
+
+.anim-waterfall {
+  animation: waterfall-flow 1.4s linear infinite;
+}
+
+.anim-bob {
+  animation: speech-bob 3.2s ease-in-out infinite;
+}
+
+/* Custom cursor class toggled on fine-pointer desktops */
+.custom-cursor-active,
+.custom-cursor-active a,
+.custom-cursor-active button {
+  cursor: none;
+}
+
+.custom-cursor-active input,
+.custom-cursor-active textarea,
+.custom-cursor-active select {
+  cursor: text;
+}
+
+/* Tabular numerals helper */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Pixel step border effect using box-shadow in CSS variables */
+.pixel-shadow-frame {
+  box-shadow:
+    0 0 0 2px var(--border-strong),
+    6px 6px 0 0 var(--teal);
+}
+
+.pixel-shadow-frame-orange {
+  box-shadow:
+    0 0 0 2px var(--border-strong),
+    5px 5px 0 0 var(--orange);
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  .anim-cloud-1,
+  .anim-cloud-2,
+  .anim-twinkle,
+  .anim-firefly,
+  .anim-waterfall,
+  .anim-bob,
+  .marquee-track {
+    animation: none !important;
+  }
+
+  .scene-layer {
+    transition-duration: 0.01ms !important;
+  }
+
+  * {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal filter chips on tiny screens */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Print layout for resume download/print option */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: var(--bg-elevated);
+    color: var(--text);
+  }
+}
